@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Satyam and Sonal//Wedding Invitation//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:satyam-sonal-wedding-20270515@example.com
+DTSTAMP:20261216T000000Z
+DTSTART:20270515T133000Z
+DTEND:20270515T173000Z
+SUMMARY:Satyam & Sonal Wedding
+LOCATION:The Heaven Palace
+DESCRIPTION:Wedding celebration of Satyam and Sonal.
+URL:https://maps.app.goo.gl/YyK86Va7egw7uVgx7?g_st=ic
+END:VEVENT
+END:VCALENDAR
